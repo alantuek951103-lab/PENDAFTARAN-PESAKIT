@@ -1,0 +1,5 @@
+{
+  "name": "Sistem Pengurusan Klinik KK BTR",
+  "description": "A comprehensive healthcare management system for Klinik Kesihatan Bandar Tun Razak featuring patient registration, triage, clinical consultations, automated reports, and role-based access control.",
+  "requestFramePermissions": []
+}
